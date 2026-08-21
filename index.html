@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skin Theory Aesthetics · Paid Growth Blueprint</title>
+<meta name="description" content="A Meta & Google Ads growth blueprint built specifically for Skin Theory Aesthetics, Mount Kisco NY: audit, proof, and a 30-day plan to turn ad spend into booked patients.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F2EC;
+    --surface:#FFFFFF;
+    --surface-warm:#FBF8F3;
+    --ink:#23201C;
+    --ink-2:#6E6659;
+    --ink-3:#9A9384;
+    --line:#E7E0D5;
+    --brand:#8A6D45;
+    --good:#2F7A55;
+    --good-bg:#E7F1EA;
+    --alert:#B23A2E;
+    --alert-bg:#F8E9E6;
+    --radius:14px;
+    --maxw:1000px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 32px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-0.01em;color:var(--ink);text-wrap:balance}
+  p{text-wrap:pretty}
+  .eyebrow{font-weight:600;font-size:12px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand)}
+  strong{font-weight:600;color:var(--ink)}
+
+  /* Hero split */
+  .hero{padding:56px 0 44px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:48px;align-items:center}
+  .hero .eyebrow{margin-bottom:16px;display:inline-block}
+  .hero h1{font-size:clamp(32px,4.4vw,48px);max-width:16ch;text-wrap:normal}
+  .hero h1 .accent{color:var(--brand)}
+  .rule{width:52px;height:3px;background:var(--brand);border-radius:2px;margin:20px 0}
+  .hero .lede{font-size:17px;color:var(--ink-2);max-width:44ch}
+  .hero .meta{margin-top:18px;font-size:12.5px;color:var(--ink-3);letter-spacing:.02em}
+
+  /* Audit snapshot card */
+  .snapshot{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 24px;box-shadow:0 18px 40px -28px rgba(35,32,28,.4)}
+  .snapshot .sh{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+  .snapshot .sh .t{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+  .snapshot .sh .u{font-size:12px;color:var(--brand);font-weight:600}
+  .row{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+  .row:last-child{border-bottom:0;padding-bottom:2px}
+  .row .ic{width:20px;height:20px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;margin-top:1px;font-size:12px;font-weight:700}
+  .ic.alert{background:var(--alert-bg);color:var(--alert)}
+  .ic.good{background:var(--good-bg);color:var(--good)}
+  .row .rt{font-size:14.5px;font-weight:600;line-height:1.3}
+  .row .rs{font-size:13px;color:var(--ink-2);margin-top:2px}
+  .row .rt .flag{font-size:11px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;margin-left:6px}
+  .flag.alert{color:var(--alert)}
+  .flag.good{color:var(--good)}
+
+  /* Section scaffold */
+  section{padding:30px 0}
+  .section-head{margin-bottom:22px}
+  .section-head .eyebrow{margin-bottom:12px;display:inline-block}
+  .section-head h2{font-size:clamp(23px,3vw,30px);max-width:24ch}
+  .section-head .sub{margin-top:11px;color:var(--ink-2);font-size:16px;max-width:58ch}
+  .divider{height:1px;background:var(--line);max-width:var(--maxw);margin:0 auto}
+
+  /* Proof */
+  .proof{background:var(--ink);color:#F3EFE8;border-radius:18px;padding:36px 38px}
+  .proof .eyebrow{color:#D8B27E}
+  .proof h2{color:#FBF8F3;font-size:clamp(21px,2.8vw,28px);max-width:30ch;margin-top:10px}
+  .proof .sub{color:#B9B2A6;margin-top:10px;font-size:15px;max-width:52ch}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+  .stat{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:20px 18px}
+  .stat .num{font-family:'Fraunces',serif;font-weight:600;font-size:34px;line-height:1;color:#EBD9BF;letter-spacing:-0.02em}
+  .stat .num .u{font-size:19px;color:#D8B27E}
+  .stat .lbl{margin-top:10px;font-size:12.5px;color:#C7C0B4;line-height:1.4}
+  .proof .foot{margin-top:18px;font-size:12px;color:#8F887C;max-width:76ch}
+
+  /* Roadmap */
+  .phases{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .phase{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;position:relative;overflow:hidden}
+  .phase::before{content:"";position:absolute;top:0;left:0;height:3px;width:100%;background:var(--brand);opacity:.85}
+  .phase .pn{font-family:'Fraunces',serif;font-size:13px;color:var(--brand);font-weight:600}
+  .phase .wk{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-top:3px}
+  .phase h3{font-size:16px;margin:11px 0 8px;line-height:1.2}
+  .phase p{font-size:12.5px;color:var(--ink-2)}
+  .phase .out{display:block;margin-top:10px;font-size:12.5px;color:var(--good);font-weight:500}
+  .phase .out b{font-weight:600}
+
+  /* CTA */
+  .cta{background:var(--surface-warm);border:1px solid var(--line);border-radius:18px;padding:32px 38px;text-align:center}
+  .cta .eyebrow{color:var(--good)}
+  .cta h2{font-size:clamp(21px,2.8vw,29px);margin:12px auto 0;max-width:24ch}
+  .cta p{margin:12px auto 0;color:var(--ink-2);font-size:16px;max-width:50ch}
+  .cta .badge{display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--good-bg);color:var(--good);font-weight:600;font-size:14px;padding:10px 19px;border-radius:999px}
+  .cta .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--good)}
+
+  footer{border-top:1px solid var(--line);margin-top:8px}
+  footer .wrap{padding:22px 32px;text-align:center;font-size:12px;color:var(--ink-3)}
+
+  @media(max-width:820px){
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .stats,.phases{grid-template-columns:1fr 1fr}
+    .proof{padding:30px 24px}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 20px}
+    .stats,.phases{grid-template-columns:1fr}
+    .hero{padding:40px 0 30px}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Hero + Audit snapshot -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Meta &amp; Google Ads · Growth Blueprint</span>
+          <h1>More <span class="accent">booked patients.</span><br>Not just leads.</h1>
+          <div class="rule"></div>
+          <p class="lede">A paid-growth plan built specifically for Skin Theory, after auditing your live tracking, your local market, and where your patients actually come from.</p>
+          <div class="meta">Prepared for Skin Theory Aesthetics · Mount Kisco, NY · August 2026</div>
+        </div>
+
+        <div class="snapshot">
+          <div class="sh">
+            <span class="t">Live audit of your setup</span>
+            <span class="u">skintheoryny.com</span>
+          </div>
+          <div class="row">
+            <div class="ic alert">!</div>
+            <div><div class="rt">No Meta Pixel or Conversions API<span class="flag alert">Fix</span></div><div class="rs">Meta ads currently can't be tracked or optimized.</div></div>
+          </div>
+          <div class="row">
+            <div class="ic alert">!</div>
+            <div><div class="rt">Booked patients aren't tracked<span class="flag alert">Fix</span></div><div class="rs">Bookings sit off-site on Aesthetic Record.</div></div>
+          </div>
+          <div class="row">
+            <div class="ic good">&#10003;</div>
+            <div><div class="rt">Google Ads, GA4 &amp; Tag Manager<span class="flag good">Live</span></div><div class="rs">Solid base, not yet tuned for bookings.</div></div>
+          </div>
+          <div class="row">
+            <div class="ic good">&#10003;</div>
+            <div><div class="rt">Local town landing pages<span class="flag good">Ready</span></div><div class="rs">Bedford, Scarsdale, Chappaqua, Armonk.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="divider"></div>
+
+  <!-- Proof -->
+  <section>
+    <div class="wrap">
+      <div class="proof">
+        <span class="eyebrow">01 · Proof from practices like yours</span>
+        <h2>We run Meta &amp; Google Ads for aesthetics, plastic surgery and laser clinics.</h2>
+        <p class="sub">A snapshot from live client accounts we currently manage:</p>
+        <div class="stats">
+          <div class="stat"><div class="num">9.2<span class="u">×</span></div><div class="lbl">Return on ad spend, aesthetics clinic</div></div>
+          <div class="stat"><div class="num">71<span class="u">%</span></div><div class="lbl">Lower cost per lead in one month</div></div>
+          <div class="stat"><div class="num">+417<span class="u">%</span></div><div class="lbl">Growth in patient calls, month over month</div></div>
+          <div class="stat"><div class="num">£10<span class="u"></span></div><div class="lbl">Cost per lead via Performance Max</div></div>
+        </div>
+        <p class="foot">Real figures from active client accounts, names withheld for confidentiality. Results vary by market, offer and budget, and we plan for yours specifically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">02 · Your first 30 days</span>
+        <h2>A clear path from setup to scale.</h2>
+        <p class="sub">Built for a lean start, so we prove what works before spending more. High-level view below; execution is tailored once we begin.</p>
+      </div>
+      <div class="phases">
+        <div class="phase">
+          <div class="pn">Phase 1</div><div class="wk">Week 1</div>
+          <h3>Measurement Foundation</h3>
+          <p>Meta Pixel and Conversions API live, with your Aesthetic Record bookings wired in as conversions.</p>
+          <span class="out"><b>Outcome:</b> every dollar becomes measurable.</span>
+        </div>
+        <div class="phase">
+          <div class="pn">Phase 2</div><div class="wk">Week 2</div>
+          <h3>Precision Local Acquisition</h3>
+          <p>Lean Google Search and Meta campaigns across your Westchester towns and top treatments.</p>
+          <span class="out"><b>Outcome:</b> qualified local patients start coming in.</span>
+        </div>
+        <div class="phase">
+          <div class="pn">Phase 3</div><div class="wk">Week 3</div>
+          <h3>Signal-Based Optimization</h3>
+          <p>Budget shifts toward what actually books appointments, not just clicks or cheap leads.</p>
+          <span class="out"><b>Outcome:</b> cost per booked patient drops.</span>
+        </div>
+        <div class="phase">
+          <div class="pn">Phase 4</div><div class="wk">Week 4</div>
+          <h3>Prove &amp; Scale</h3>
+          <p>A clear report on cost per booked patient, plus a plan to scale the winners.</p>
+          <span class="out"><b>Outcome:</b> predictable, profitable growth.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow">The next step</span>
+        <h2>Want the full picture first?</h2>
+        <p>We'll deliver a <strong>free, detailed audit</strong> of your Google and Meta setup, with the exact fixes and quick wins, within 24 to 48 hours. No commitment.</p>
+        <div class="badge"><span class="dot"></span>Free audit, delivered in 24 to 48 hours</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Prepared for Skin Theory Aesthetics · Mount Kisco, NY · August 2026</div>
+  </footer>
+
+</body>
+</html>
